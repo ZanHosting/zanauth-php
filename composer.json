@@ -1,0 +1,40 @@
+{
+  "name": "zanhosting/zanauth",
+  "description": "PHP client for ZanAuth: sign-in, sessions, token verification, machine tokens, and the customer-area API.",
+  "homepage": "https://zanhosting.com/",
+  "type": "library",
+  "license": "Apache-2.0",
+  "authors": [
+    {
+      "name": "ZanHosting Corporation",
+      "homepage": "https://zanhosting.com/"
+    }
+  ],
+  "require": {
+    "php": ">=8.5",
+    "ext-ctype": "*",
+    "ext-curl": "*",
+    "ext-filter": "*",
+    "ext-hash": "*",
+    "ext-json": "*",
+    "ext-openssl": "*",
+    "zanhosting/zancache": "self.version",
+    "zanhosting/zancrypto": "self.version",
+    "zanhosting/zancurl": "self.version",
+    "zanhosting/zanjwt": "self.version",
+    "zanhosting/zanutils": "self.version"
+  },
+  "suggest": {
+    "ext-session": "For the integration with PHP sessions"
+  },
+  "autoload": {
+    "psr-4": {
+      "ZanHosting\\ZanAuth\\": ""
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "sort-packages": true
+  }
+}
